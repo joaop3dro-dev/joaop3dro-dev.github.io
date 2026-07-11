@@ -1,10 +1,36 @@
-export default function ProjectCard({ project }) {
+export default function ProjectCard({ project, featured = false }) {
+  const tags = project.tags ?? []
+  const details = project.details ?? []
+  const accent = project.accent ?? 'from-slate-200 to-slate-50'
+  const previewUrl = project.previewUrl
+  const previewLabel = project.previewLabel ?? 'Preview'
   const content = (
     <article className="group relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_18px_45px_-35px_rgba(15,23,42,0.28)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_60px_-40px_rgba(15,23,42,0.34)]">
       <div
-        className={`absolute inset-0 bg-gradient-to-br ${project.accent} opacity-0 transition duration-300 group-hover:opacity-100`}
+        className={`absolute inset-0 bg-gradient-to-br ${accent} opacity-0 transition duration-300 group-hover:opacity-100`}
       />
-      <div className="relative flex h-full flex-col gap-5">
+      <div
+        className={`relative flex h-full flex-col gap-5 ${
+          featured ? 'lg:grid lg:grid-cols-[minmax(0,1.1fr)_minmax(22rem,0.9fr)] lg:items-start' : ''
+        }`}
+      >
+        {previewUrl ? (
+          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 lg:row-span-4">
+            <div className="flex items-center justify-between border-b border-slate-200 px-4 py-3 text-xs text-slate-500">
+              <span>{previewLabel}</span>
+              <span className="font-medium text-slate-700">{project.title}</span>
+            </div>
+            <div className="aspect-[16/10] bg-white">
+              <iframe
+                title={`${project.title} preview`}
+                src={previewUrl}
+                loading="lazy"
+                className="h-full w-full"
+              />
+            </div>
+          </div>
+        ) : null}
+
         <div className="space-y-2">
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-500">
             Projeto
@@ -16,7 +42,7 @@ export default function ProjectCard({ project }) {
         </div>
 
         <ul className="space-y-2 text-sm leading-6 text-slate-700">
-          {project.details.map((detail) => (
+          {details.map((detail) => (
             <li key={detail} className="flex gap-2">
               <span className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-slate-400" />
               <span>{detail}</span>
@@ -24,8 +50,8 @@ export default function ProjectCard({ project }) {
           ))}
         </ul>
 
-        <div className="mt-auto flex flex-wrap gap-2">
-          {project.tags.map((tag) => (
+        <div className="mt-auto flex flex-wrap gap-2 lg:mt-0">
+          {tags.map((tag) => (
             <span
               key={tag}
               className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-700"
