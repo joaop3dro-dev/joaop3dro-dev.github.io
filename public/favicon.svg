@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">JP favicon</title>
+  <rect width="64" height="64" rx="14" fill="#0B0D12" />
+  <path d="M46 8h10v10H46z" fill="#3B66FF" />
+  <text
+    x="31"
+    y="43"
+    fill="#F5F3EE"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="27"
+    font-weight="700"
+    text-anchor="middle"
+  >JP</text>
+</svg>
