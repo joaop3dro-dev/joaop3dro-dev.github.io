@@ -8,7 +8,7 @@ The content is written in two layers. Visitors can first understand the purpose 
 
 ## Live portfolio
 
-Visit the published website at [joaop3dro-dev.github.io/portfolio](https://joaop3dro-dev.github.io/portfolio/).
+Visit the published website at [joaopedroalves.me](https://joaopedroalves.me/).
 
 The interface is available in Portuguese and English.
 
@@ -42,7 +42,7 @@ Selva Roasting is a published website for a fictional specialty coffee brand. It
 Technical evidence includes Next.js, Tailwind CSS, localized routes, responsive layouts, accessible interactions, structured metadata, static export, and GitHub Pages deployment.
 
 - Status: published demonstration
-- Live demo: [joaop3dro-dev.github.io/selva-roasting](https://joaop3dro-dev.github.io/selva-roasting/)
+- Live demo: [joaopedroalves.me/selva-roasting](https://joaopedroalves.me/selva-roasting/)
 - Source code: [github.com/joaop3dro-dev/selva-roasting](https://github.com/joaop3dro-dev/selva-roasting)
 
 ## Portfolio stack

@@ -6,7 +6,7 @@ export const contactValues = {
 
 const projectLinks = {
   vendura: 'https://github.com/joaop3dro-dev/vendura',
-  selvaDemo: 'https://joaop3dro-dev.github.io/selva-roasting/',
+  selvaDemo: 'https://joaopedroalves.me/selva-roasting/',
   selvaSource: 'https://github.com/joaop3dro-dev/selva-roasting',
 }
 
