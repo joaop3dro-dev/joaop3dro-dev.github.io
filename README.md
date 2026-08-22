@@ -101,7 +101,7 @@ Vite will print the local address in the terminal.
 
 The portfolio is deployed through GitHub Actions. A push to `main`, or a manual workflow run, installs the dependencies, builds the Vite application, and publishes only the generated `dist` directory to GitHub Pages.
 
-Vite uses `/portfolio/` as its base path so assets resolve correctly at the project website address.
+Vite uses `/` as its base path because the portfolio is deployed at the site root.
 
 ## Quality checks
 
